@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://41kgw4yoosbh" path="res://Yellow.png" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://frndqjqxxv8p" path="res://Terrain (16x16).png" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://wmaq74hyriha" path="res://scene/finn.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://c5kfwdti00unj" path="res://scene/collectable.tscn" id="4_1bvp3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h2yge"]
 texture = ExtResource("2_0xm2m")
@@ -192,13 +193,8 @@ metadata/_edit_horizontal_guides_ = [-96.0]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=864171386]
 texture_filter = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.0
-offset_right = -1.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_right = 1142.0
+offset_bottom = 623.0
 texture = ExtResource("1_ig7tw")
 stretch_mode = 1
 
@@ -214,5 +210,23 @@ layer_0/tile_data = PackedInt32Array(1310718, 524288, 0, 1376254, 524288, 1, 131
 position = Vector2(28, 5)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=2086083052]
-position = Vector2(131.5, 263)
+position = Vector2(126.5, 260.5)
 scale = Vector2(0.5, 0.5)
+
+[node name="Collectable" parent="." unique_id=586291619 instance=ExtResource("4_1bvp3")]
+position = Vector2(306, -118)
+
+[node name="Collectable2" parent="." unique_id=636047393 instance=ExtResource("4_1bvp3")]
+position = Vector2(-2, 219)
+
+[node name="Collectable3" parent="." unique_id=859209644 instance=ExtResource("4_1bvp3")]
+position = Vector2(152, 97)
+
+[node name="Collectable4" parent="." unique_id=661728027 instance=ExtResource("4_1bvp3")]
+position = Vector2(600, 380)
+
+[node name="Collectable5" parent="." unique_id=558458302 instance=ExtResource("4_1bvp3")]
+position = Vector2(558, -119)
+
+[node name="Collectable6" parent="." unique_id=136576853 instance=ExtResource("4_1bvp3")]
+position = Vector2(1048, -12)
