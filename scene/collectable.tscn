@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c5kfwdti00unj"]
 
+[ext_resource type="Script" uid="uid://crf73gswb4ovr" path="res://scene/collectable.gd" id="1_28dhl"]
 [ext_resource type="Texture2D" uid="uid://cm8km2m55uh6d" path="res://Strawberry.png" id="1_cvn2h"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lquwl"]
@@ -133,6 +134,7 @@ animations = [{
 radius = 12.369317
 
 [node name="Collectable" type="Area2D" unique_id=586291619]
+script = ExtResource("1_28dhl")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2012104133]
 texture_filter = 1
@@ -144,3 +146,5 @@ frame_progress = 0.93517005
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=8458440]
 position = Vector2(66, 203)
 shape = SubResource("CircleShape2D_wo5et")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
